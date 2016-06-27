@@ -1,0 +1,1 @@
+DMAT is a GUI front-end for our Data Munging and Augmentation Utilities.
